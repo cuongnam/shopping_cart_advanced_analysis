@@ -17,7 +17,7 @@ Biểu đồ này hiển thị **9 subplots (3×3 grid)** so sánh chi tiết:
 ### **Hàng 3️⃣: SO SÁNH THUẬT TOÁN (Algorithm Comparison)**
 7. **Regular Speedup**: Tỷ lệ tốc độ Apriori vs FP-Growth (Regular)
 8. **Weighted Speedup**: Tỷ lệ tốc độ Apriori vs FP-Growth (Weighted)
-9. **Overall Time Comparison**: Bar chart so sánh cả 4 thuật toán
+9. **Overall Time Comparison**: Bar chart so sánh cả 4 thuật toán.
 
 ---
 
