@@ -58,4 +58,4 @@ Dưới đây là bảng thống kê số lượng luật dựa trên các ngư�
 ---
 
 ## 🎯 Ghi chú
-*Kết quả thực nghiệm này cho thấy việc tối ưu hóa thuật toán không chỉ nằm ở tốc độ chạy (như Chủ đề 4) mà còn nằm ở khả năng lọc ra các thông tin có giá trị ra quyết định kinh doanh thực tế (Chủ đề 3).*
+*Kết quả thực nghiệm này cho thấy việc tối ưu hóa thuật toán không chỉ nằm ở tốc độ chạy (như Chủ đề 4) mà còn nằm ở khả năng lọc ra các thông tin có giá trị ra quyết định kinh doanh thực tế (Chủ đề 3).* 
